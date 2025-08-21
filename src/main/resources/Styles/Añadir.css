@@ -1,0 +1,88 @@
+/* Contenedor principal */
+.ventana {
+    -fx-background-color: white;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0.3, 0, 4);
+}
+
+/* Header */
+.header {
+    -fx-background-color: #e6f4ec;
+    -fx-padding: 16 16 16 20;
+    -fx-background-radius: 10 10 0 0;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.titulo {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a1a1a;
+}
+
+/* Contenido */
+.contenido {
+    -fx-padding: 15 15 15 15;
+}
+
+/* Labels de campos */
+.contenido Label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #424242;
+    -fx-font-weight: bold;
+    -fx-padding: 4 0 2 4;
+    -fx-alignment: BASELINE_LEFT;
+}
+
+/* TextField */
+.text-field {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14;
+    -fx-font-size: 13px;
+}
+
+/* SplitMenuButton */
+.split-menu-button {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14;
+    -fx-font-size: 13px;
+}
+
+.split-menu-button .menu-item {
+    -fx-pref-width: 372;
+}
+
+.context-menu {
+    -fx-pref-width: 372;
+}
+
+/* Botones */
+.botones {
+    -fx-alignment: CENTER;
+    -fx-spacing: 10;
+}
+
+.botones .button {
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* Botón Cancelar */
+#btnCancelar {
+    -fx-background-color: transparent;
+    -fx-text-fill: #424242;
+}
+
+/* Botón Guardar */
+#btnGuardar {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: black;
+}

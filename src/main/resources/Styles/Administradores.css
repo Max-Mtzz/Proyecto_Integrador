@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.root {
+    -fx-font-family: 'Poppins', sans-serif;
+}
+
+/* MENÚ LATERAL */
+.menu-lateral {
+    -fx-background-color: #1a2e2e;
+    -fx-padding: 20 10;
+}
+
+.item-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-pref-width: 160;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+
+.item-menu:hover {
+    -fx-background-color: #2d4444;
+}
+
+.seleccionado {
+    -fx-background-color: #58e091;
+    -fx-text-fill: black;
+}
+
+.hamburguesa-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+/* USUARIO ABAJO */
+.usuario-box {
+    -fx-padding: 10;
+    -fx-background-color: transparent;
+}
+
+.usuario-icono {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+}
+
+.usuario-nombre {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+/* CONTENIDO */
+.fondo-contenido {
+    -fx-background-color: #f4f4f4;
+}
+
+.titulo-principal {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2a2a2a;
+}
+
+.card-tabla {
+    -fx-background-color: #eaeaea;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+}
+
+.tabla-admin {
+    -fx-background-color: transparent;
+    -fx-border-radius: 10;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #d0d0d0 transparent;
+}
+
+.table-cell {
+    -fx-alignment: CENTER;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #616661;
+}
+
+.boton-flotante {
+    -fx-background-color: #1a4c3f;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50%;
+    -fx-cursor: hand;
+}
+
+.btn-flotante{
+    -fx-background-color: #1a4c3f;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50%;
+    -fx-cursor: hand;
+}

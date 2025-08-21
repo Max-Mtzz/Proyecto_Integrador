@@ -1,0 +1,45 @@
+.login-card {
+    -fx-background-color: #1c2e2e;
+    -fx-padding: 30;
+    -fx-border-radius: 15;
+    -fx-background-radius: 15;
+    -fx-max-width: 300;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 15, 0.3, 0, 4);
+}
+
+.login-label{
+    -fx-text-fill: #ff0000;
+    -fx-font-family: 'Poppins';
+    -fx-font-size: 12px;
+}
+
+.titulo-login {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-family: 'Poppins SemiBold';
+}
+
+.text-field, .password-field {
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+    -fx-font-family: 'Poppins';
+    -fx-alignment: CENTER_LEFT;
+}
+
+.boton-login {
+    -fx-background-color: #7ae582;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-family: 'Poppins SemiBold';
+    -fx-padding: 8 20 8 20;
+}
+
+.boton-login:hover {
+    -fx-background-color: #6dd672;
+}
+
+.barra_superior{
+    -fx-background-color: #2a3c3c;
+}

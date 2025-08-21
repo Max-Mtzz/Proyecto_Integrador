@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400" prefWidth="350" styleClass="ventana" stylesheets="@../../../Styles/Añadir.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jmc.proyecto_integrador.AgregarSede">
+
+    <!-- Header Verde -->
+    <VBox>
+        <HBox prefHeight="53.0" prefWidth="360.0" styleClass="header">
+            <Label styleClass="titulo" text="Añadir Sede" />
+            <Region HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <!-- Contenedor principal -->
+        <VBox alignment="TOP_LEFT" spacing="8" styleClass="contenido">
+
+            <!-- Administrador -->
+            <Label text="Administrador" />
+            <SplitMenuButton fx:id="adminMenu" prefHeight="49.0" prefWidth="333.0" text="Seleccionar" />
+
+            <!-- Nombre de Sede -->
+            <Label text="Sede" />
+            <TextField fx:id="txtSede" prefHeight="41" prefWidth="300" promptText="Ingrese el numero de la sede" />
+            <Label text="" />
+        </VBox>
+    </VBox>
+
+    <!-- Botones -->
+    <HBox alignment="CENTER" layoutX="20.0" layoutY="337.0" prefWidth="300" spacing="10" styleClass="botones">
+        <Button fx:id="btnCancelar" onAction="#cerrarVentana" text="Cancelar" />
+        <Button fx:id="btnGuardar" onAction="#guardarSede" text="Guardar" />
+    </HBox>
+</AnchorPane>
